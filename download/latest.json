@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T07:39:33.844Z",
+  "updatedAt": "2026-12-17T15:10:51.319Z",
   "apps": {
     "com.memorycell.app": {
-      "versionCode": 56,
-      "versionName": "1.0.55",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/app-1.0.55/MemoryCell-1.0.55.apk",
-      "size": 31139850,
-      "sha256": "5638479ba0d3e0077c5daabb12514082f17ace1d20dab8e08d64f29650b4d139",
-      "notes": "题库 682 道题补解析：500 道选择题 + 182 道原卷只标对错的判断题，翻面即可看到「为什么选它/错在哪个词」；卡片库展开判断题补上「判断·正确/错误」一行；答案来源去掉重复的「章节题库」"
+      "versionCode": 57,
+      "versionName": "1.0.56",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/app-1.0.56/MemoryCell-1.0.56.apk",
+      "size": 31143946,
+      "sha256": "8eefdfee45edebbeffae22704c6e8435b41b6f2e805a28de3a2336bf0dd502ee",
+      "notes": "同步修复：ngrok 拦截请求时不再静默失败；App 与网页同版本"
     },
     "com.memorycell.stock": {
       "versionCode": 21,

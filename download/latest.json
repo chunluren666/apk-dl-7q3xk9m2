@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2026-12-17T07:39:33.844Z",
+  "apps": {
+    "com.memorycell.app": {
+      "versionCode": 56,
+      "versionName": "1.0.55",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/app-1.0.55/MemoryCell-1.0.55.apk",
+      "size": 31139850,
+      "sha256": "5638479ba0d3e0077c5daabb12514082f17ace1d20dab8e08d64f29650b4d139",
+      "notes": "题库 682 道题补解析：500 道选择题 + 182 道原卷只标对错的判断题，翻面即可看到「为什么选它/错在哪个词」；卡片库展开判断题补上「判断·正确/错误」一行；答案来源去掉重复的「章节题库」"
+    },
+    "com.memorycell.stock": {
+      "versionCode": 21,
+      "versionName": "1.0.20",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-1.0.20/StockApp-1.0.20.apk",
+      "size": 265078,
+      "sha256": "d7eccf79d24fccba64114219fbe984ff46c563bfa7d5448a1afb52fa612b84e4",
+      "notes": "断网不再白屏：页面与数据会落盘，连不上服务器时回上次内容，顶部提示离线内容"
+    },
+    "com.memorycell.jc": {
+      "versionCode": 17,
+      "versionName": "1.0.16",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.16/LotteryApp-1.0.16.apk",
+      "size": 306038,
+      "sha256": "3770e07c9a5804eb5cefef24ec5c0a0fbce598251211e081246eeba9f00276c1",
+      "notes": "断网不再白屏：页面与数据会落盘，连不上服务器时回上次内容，顶部提示离线内容"
+    }
+  }
+}

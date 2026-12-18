@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T00:56:04.913Z",
+  "updatedAt": "2026-12-18T01:45:16.888Z",
   "apps": {
     "com.memorycell.app": {
-      "versionCode": 58,
-      "versionName": "1.0.57",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/app-1.0.57/MemoryCell-1.0.57.apk",
+      "versionCode": 59,
+      "versionName": "1.0.58",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/app-1.0.58/MemoryCell-1.0.58.apk",
       "size": 31143946,
-      "sha256": "fd5bd339af45e4e432827bca27f9bda0b43cf959588e1eb8cf67cc3d4ed515d1",
-      "notes": "修好更新镜像：清单同步到 jsDelivr 并清缓存，不会再出现『发了新版却说已是最新』"
+      "sha256": "23257c0ee2e97efc8d34e2c9cab77fcb53c695606837bd902c8ab1b67f4e687a",
+      "notes": "修好自动更新：镜像换成实测可用的，清单取最新版本，连 WiFi 自动下载"
     },
     "com.memorycell.stock": {
       "versionCode": 21,

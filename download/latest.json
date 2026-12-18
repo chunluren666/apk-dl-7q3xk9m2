@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T07:29:18.818Z",
+  "updatedAt": "2026-12-18T17:38:11.911Z",
   "apps": {
     "com.memorycell.app": {
-      "versionCode": 62,
-      "versionName": "1.0.61",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/app-1.0.61/MemoryCell-1.0.61.apk",
-      "size": 31143946,
-      "sha256": "cf9c09d0f7563074d08d9a6b179f27083a2497f9415798602bd77d77dba4aa70",
-      "notes": "同步状态胶囊：学习页/首页实时显示同步状态，点一下立即对齐服务器；修 pull busy 误报"
+      "versionCode": 63,
+      "versionName": "1.0.62",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/app-1.0.62/MemoryCell-1.0.62.apk",
+      "size": 31148042,
+      "sha256": "5ace89390b301fff8dc2ef18ed78262298b4e3d7d841ff08f57d8fae1cbad85c",
+      "notes": "断联修复：首页「离线」提示条随同步状态实时刷新，恢复后自动撤掉，不再一直挂着旧时间"
     },
     "com.memorycell.stock": {
       "versionCode": 21,

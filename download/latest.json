@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:20:09.880Z",
+  "updatedAt": "2026-12-19T16:18:58.341Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -10,12 +10,12 @@
       "notes": "断联修复：首页「离线」提示条随同步状态实时刷新，恢复后自动撤掉，不再一直挂着旧时间"
     },
     "com.memorycell.stock": {
-      "versionCode": 23,
-      "versionName": "1.0.22",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-1.0.22/StockApp-1.0.22.apk",
-      "size": 265078,
-      "sha256": "cb7b1d31d3a080a774fd3003a3cdfcf6b7f73112803796a1f5713b89c767c608",
-      "notes": "再快一步：GET 请求复用连接，进页面少绕几趟握手"
+      "versionCode": 24,
+      "versionName": "1.0.23",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-1.0.23/StockApp-1.0.23.apk",
+      "size": 269174,
+      "sha256": "c2cbee99f1b9e36c9ec7bbd87df784b87cf912f0588478e296c5a4e185a28538",
+      "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
     },
     "com.memorycell.jc": {
       "versionCode": 19,

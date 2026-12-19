@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:48:57.136Z",
+  "updatedAt": "2026-12-19T09:49:07.822Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -22,7 +22,7 @@
       "versionName": "1.0.16",
       "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.16/LotteryApp-1.0.16.apk",
       "size": 306038,
-      "sha256": "3770e07c9a5804eb5cefef24ec5c0a0fbce598251211e081246eeba9f00276c1",
+      "sha256": "22f6f12d57be012d544431a2aa4ea6f48ba71b841a53b39a972e8d4b1da909e6",
       "notes": "断网不再白屏：页面与数据会落盘，连不上服务器时回上次内容，顶部提示离线内容"
     }
   }

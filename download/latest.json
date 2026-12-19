@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:18:58.341Z",
+  "updatedAt": "2026-12-19T16:19:11.366Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -21,8 +21,8 @@
       "versionCode": 19,
       "versionName": "1.0.18",
       "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.18/LotteryApp-1.0.18.apk",
-      "size": 306038,
-      "sha256": "e8c8871ba60dcc93c7ae0d878f612ac08e648340bdff28d713a191ffa2daa338",
+      "size": 310134,
+      "sha256": "dfba174dc26820e7647bae4420683749bcbfbfa093a84298c1c162f8364de0d7",
       "notes": "再快一步：GET 请求复用连接，进页面少绕几趟握手"
     }
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:38:11.911Z",
+  "updatedAt": "2026-12-19T09:48:57.136Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -10,12 +10,12 @@
       "notes": "断联修复：首页「离线」提示条随同步状态实时刷新，恢复后自动撤掉，不再一直挂着旧时间"
     },
     "com.memorycell.stock": {
-      "versionCode": 21,
-      "versionName": "1.0.20",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-1.0.20/StockApp-1.0.20.apk",
+      "versionCode": 22,
+      "versionName": "1.0.21",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-1.0.21/StockApp-1.0.21.apk",
       "size": 265078,
-      "sha256": "d7eccf79d24fccba64114219fbe984ff46c563bfa7d5448a1afb52fa612b84e4",
-      "notes": "断网不再白屏：页面与数据会落盘，连不上服务器时回上次内容，顶部提示离线内容"
+      "sha256": "30eaacb5f50912477b47ba631f943b3e1d6e140f46362030999f625835814115",
+      "notes": "进页面更快：修好条件请求，页面与数据第二次起直接命中缓存不再整份重下"
     },
     "com.memorycell.jc": {
       "versionCode": 17,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:49:07.822Z",
+  "updatedAt": "2026-12-19T09:53:33.743Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "进页面更快：修好条件请求，页面与数据第二次起直接命中缓存不再整份重下"
     },
     "com.memorycell.jc": {
-      "versionCode": 17,
-      "versionName": "1.0.16",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.16/LotteryApp-1.0.16.apk",
+      "versionCode": 18,
+      "versionName": "1.0.17",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.17/LotteryApp-1.0.17.apk",
       "size": 306038,
-      "sha256": "22f6f12d57be012d544431a2aa4ea6f48ba71b841a53b39a972e8d4b1da909e6",
-      "notes": "断网不再白屏：页面与数据会落盘，连不上服务器时回上次内容，顶部提示离线内容"
+      "sha256": "21a578caa81c89dd413b948b52ce94c9fe36580d73a9ed27fc92dd6a09a61c1f",
+      "notes": "进页面更快：修好条件请求，页面与数据第二次起直接命中缓存不再整份重下"
     }
   }
 }

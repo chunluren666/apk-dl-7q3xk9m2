@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:16:54.469Z",
+  "updatedAt": "2026-12-30T16:48:47.140Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
     },
     "com.memorycell.jc": {
-      "versionCode": 23,
-      "versionName": "1.0.22",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.22/LotteryApp-1.0.22.apk",
+      "versionCode": 24,
+      "versionName": "1.0.23",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.23/LotteryApp-1.0.23.apk",
       "size": 310134,
-      "sha256": "cb0eae8854a45171a2d4db33efee14289262b762fe112471c5cd1e1b048e56ea",
-      "notes": "界面丰富化：去掉分析文字、已开奖默认显示全部玩法、配色与元素更丰富；修复 App 掉线（ngrok 重复进程）"
+      "sha256": "79438869d47c2e29c3100afd11c87f62945d02e4b644e3bc4d9e98e623b4c989",
+      "notes": "自动投注（AI 模拟盘）：每日自动选注+真实赔率结算+复盘调参；大字号跟随手机系统字号自动适配（不截断）；页面四周加可见边界；修复 e2e JS 校验"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:41:14.678Z",
+  "updatedAt": "2026-12-30T18:00:04.543Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
     },
     "com.memorycell.jc": {
-      "versionCode": 28,
-      "versionName": "1.0.27",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.27/LotteryApp-1.0.27.apk",
+      "versionCode": 29,
+      "versionName": "1.0.28",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.28/LotteryApp-1.0.28.apk",
       "size": 310134,
-      "sha256": "82e4843c291fc1c3206a505a521753658b8854ac8175ecf0f34b1e6fd7c24035",
-      "notes": "App 回前台自动校验页面版本：退后台超60秒回来若页面是旧版就整页重载（修「切回来一直停在旧页面」）"
+      "sha256": "5494ba79eecca3323ed099510cc7df32dfdfd7c678301c7373c9b7653863f4ca",
+      "notes": "修复「更新后一直正在连接」：原生加载遮罩在页面加载失败时也会撤掉并自动重试3次；页面请求超时缩短（6s/12s，2次重试即回缓存页）"
     }
   }
 }

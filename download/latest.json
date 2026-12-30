@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:30:03.844Z",
+  "updatedAt": "2026-12-30T11:36:32.162Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
     },
     "com.memorycell.jc": {
-      "versionCode": 21,
-      "versionName": "1.0.20",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.20/LotteryApp-1.0.20.apk",
+      "versionCode": 22,
+      "versionName": "1.0.21",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.21/LotteryApp-1.0.21.apk",
       "size": 310134,
-      "sha256": "8ff25a7af3b6816390fd92420982b79702b9eb75c07effc044a0f7150f69dcf5",
-      "notes": "界面重做 UI 3.0：卡片概率条/结论/分析折叠、赛程列表、顶部摘要、投注面板与弹窗新视觉"
+      "sha256": "6acd28e74aed0f9b75d21b6c9b4cb103672be0867c777a73b9fb67c0184f1311",
+      "notes": "界面重做 UI 3.0（含 App 安全区适配）：卡片概率条/结论/分析折叠、赛程列表、顶部摘要、投注面板与弹窗新视觉"
     }
   }
 }

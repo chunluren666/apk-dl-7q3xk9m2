@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:00:37.388Z",
+  "updatedAt": "2027-01-01T18:32:46.235Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
     },
     "com.memorycell.jc": {
-      "versionCode": 29,
-      "versionName": "1.0.28",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.28/LotteryApp-1.0.28.apk",
+      "versionCode": 30,
+      "versionName": "1.0.29",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.29/LotteryApp-1.0.29.apk",
       "size": 310134,
-      "sha256": "5494ba79eecca3323ed099510cc7df32dfdfd7c678301c7373c9b7653863f4ca",
-      "notes": "修复「更新后一直正在连接」：原生加载遮罩在页面加载失败时也会撤掉并自动重试3次；页面请求超时缩短（6s/12s，2次重试即回缓存页）"
+      "sha256": "bc33d6e4a42fb3a0c7644ea6d46c93de39586b4cac07b5bdf552d4208ce6ae8b",
+      "notes": "注单合并AI/人工标签；玩法行改回紧凑格式；修复底部导航按钮重叠；AI模拟投注修复错位恢复每天选注；补01-01消息面"
     }
   }
 }

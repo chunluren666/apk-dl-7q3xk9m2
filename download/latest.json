@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:14:14.531Z",
+  "updatedAt": "2027-01-02T18:18:22.165Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
     },
     "com.memorycell.jc": {
-      "versionCode": 36,
-      "versionName": "1.0.35",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.35/LotteryApp-1.0.35.apk",
-      "size": 248367,
-      "sha256": "83837645d55b4e3d95885c0221e13e318a5c60e9bdf49c8bce1bdbf0ae5a4a41",
-      "notes": "复刻网页风格：白卡扁平、选项82x36、投注页AI标志+AI摘要、注单只看当天"
+      "versionCode": 37,
+      "versionName": "1.0.36",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.36/LotteryApp-1.0.36.apk",
+      "size": 252610,
+      "sha256": "2834be2fa8fb6d8b8da2fa1941d9b6d2a64d5e68de29bd80f58f9bf69f0e6b53",
+      "notes": "对齐网页实测样式：底栏图标+投注、四宫格一行、注单按日分组四列表格、AI摘要对齐"
     }
   }
 }

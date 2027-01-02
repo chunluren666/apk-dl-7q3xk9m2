@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:54:38.080Z",
+  "updatedAt": "2027-01-02T05:28:04.312Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
     },
     "com.memorycell.jc": {
-      "versionCode": 31,
-      "versionName": "1.0.30",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.30/LotteryApp-1.0.30.apk",
-      "size": 306038,
-      "sha256": "d299910846ef3e78a9bd3da083acc776c75cb05814606af1b1c88df050bfb934",
-      "notes": "原生 App（不再 WebView 套壳）；玩法选项恢复长方形；大字号不挤压；AI徽标加深；AI投注加注300/天"
+      "versionCode": 32,
+      "versionName": "1.0.31",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.31/LotteryApp-1.0.31.apk",
+      "size": 310134,
+      "sha256": "7c545d72a3873774f5574548c049a7ea1d1a884ff0689110bf558bed4a8e88c7",
+      "notes": "底栏只留预测/注单两个tab并去掉AI按钮；全站立体化渐变卡片按钮；原生App补齐网页版元素（只看命中/胶囊/折叠/洞察/单关标）"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T19:13:22.718Z",
+  "updatedAt": "2027-01-02T19:53:12.261Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -10,12 +10,12 @@
       "notes": "断联修复：首页「离线」提示条随同步状态实时刷新，恢复后自动撤掉，不再一直挂着旧时间"
     },
     "com.memorycell.stock": {
-      "versionCode": 25,
-      "versionName": "2.0.0",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-2.0.0/StockApp-2.0.0.apk",
-      "size": 131267,
-      "sha256": "86c5b9c49b079d744a4c13ebb1a2e09d14c5d72e8c95ffcba5da20982477b2b1",
-      "notes": "原生 Android App（非 WebView 套壳）：5 个底部 tab + 二级页、SVG 矢量图标、浅/深主题、原生图表"
+      "versionCode": 26,
+      "versionName": "2.1.0",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-2.1.0/StockApp-2.1.0.apk",
+      "size": 168363,
+      "sha256": "d34e77f52b88662b482a01a58001a0e8a8a2e81ee4d8e77671d31980379acd14",
+      "notes": "原生 Android App（非 WebView 套壳）全新改版：两页「股票 | 基金」+ 顶部切换、玻璃拟态视觉、重绘 SVG 矢量图标与新应用图标、浅/深主题、原生图表"
     },
     "com.memorycell.jc": {
       "versionCode": 38,

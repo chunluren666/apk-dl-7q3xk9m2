@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T18:29:49.588Z",
+  "updatedAt": "2027-01-02T19:12:48.969Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "原生 Android App（非 WebView 套壳）：5 个底部 tab + 二级页、SVG 矢量图标、浅/深主题、原生图表"
     },
     "com.memorycell.jc": {
-      "versionCode": 37,
-      "versionName": "1.0.36",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.36/LotteryApp-1.0.36.apk",
-      "size": 252610,
-      "sha256": "2834be2fa8fb6d8b8da2fa1941d9b6d2a64d5e68de29bd80f58f9bf69f0e6b53",
-      "notes": "对齐网页实测样式：底栏图标+投注、四宫格一行、注单按日分组四列表格、AI摘要对齐"
+      "versionCode": 38,
+      "versionName": "1.0.37",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.37/LotteryApp-1.0.37.apk",
+      "size": 257150,
+      "sha256": "0124988fb0fbfba760ce9a25d22cd5c3913486233a277c491ae0dd7e384cc25f",
+      "notes": "玻璃质感+矢量图标+选项数字修复+投注页日期跟预测页+AI投注更激进"
     }
   }
 }

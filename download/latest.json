@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:32:04.472Z",
+  "updatedAt": "2027-01-02T06:58:12.538Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -18,12 +18,12 @@
       "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
     },
     "com.memorycell.jc": {
-      "versionCode": 34,
-      "versionName": "1.0.33",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.33/LotteryApp-1.0.33.apk",
+      "versionCode": 35,
+      "versionName": "1.0.34",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/jc-1.0.34/LotteryApp-1.0.34.apk",
       "size": 248367,
-      "sha256": "9edeb8065eefe9ea74b66b3a1fe41a3fd49494dd0d5f6d1c73bf946cff8b7e00",
-      "notes": "修正原生「单」徽标只标在胜平负行（与网页一致）；其余同 1.0.32（旧版单行卡头/矢量立体图标/底栏变矮/总盈亏格等高）"
+      "sha256": "a3c7e821294c33c9bd129baca1914933bea5f03144730577ee5933b86889f670",
+      "notes": "字号固定不跟手机系统字号放大；其余同 1.0.33"
     }
   }
 }

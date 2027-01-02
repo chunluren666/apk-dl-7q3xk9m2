@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T18:18:54.552Z",
+  "updatedAt": "2027-01-02T18:29:49.588Z",
   "apps": {
     "com.memorycell.app": {
       "versionCode": 63,
@@ -10,12 +10,12 @@
       "notes": "断联修复：首页「离线」提示条随同步状态实时刷新，恢复后自动撤掉，不再一直挂着旧时间"
     },
     "com.memorycell.stock": {
-      "versionCode": 24,
-      "versionName": "1.0.23",
-      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-1.0.23/StockApp-1.0.23.apk",
-      "size": 269174,
-      "sha256": "c2cbee99f1b9e36c9ec7bbd87df784b87cf912f0588478e296c5a4e185a28538",
-      "notes": "秒开：有本地副本先显示再后台刷新；刷新失败才提示「显示缓存内容」"
+      "versionCode": 25,
+      "versionName": "2.0.0",
+      "url": "https://github.com/chunluren666/apk-dl-7q3xk9m2/releases/download/stock-2.0.0/StockApp-2.0.0.apk",
+      "size": 131267,
+      "sha256": "86c5b9c49b079d744a4c13ebb1a2e09d14c5d72e8c95ffcba5da20982477b2b1",
+      "notes": "原生 Android App（非 WebView 套壳）：5 个底部 tab + 二级页、SVG 矢量图标、浅/深主题、原生图表"
     },
     "com.memorycell.jc": {
       "versionCode": 37,
